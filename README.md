@@ -5,9 +5,7 @@
 - 🛠️ Primary stack: **C++**, **Python**, and **VS Code**
 
 <p align="center">
-  <video src="https://github.com/user-attachments/assets/1dff393d-4d00-4451-8fc4-34d386a2cb2c" width="600" autoplay loop muted playsinline></video>
-  <br />
-  <sub><a href="https://pixeljeff1995.artstation.com/projects/8ldGwO"></a></sub>
+  <img src="./assets/pixel-jeff-mario.gif" alt="Chill Mario pixel art animation" width="600" />
 </p>
 ---
 
